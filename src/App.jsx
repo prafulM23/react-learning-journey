@@ -9,6 +9,7 @@ import LearnConditionalRendering from "./components/learn_rendering"
 import Learnstate from "./components/learn_state"
 import LearnEffect from "./components/learn_useEffect"
 import LearnPropDrill from "./components/propdrilling/learndrill"
+import PasswordCheck from "./questions/password"
 
 
 const App = () => {
@@ -24,7 +25,10 @@ const App = () => {
       {/* <LearnList /> */}
       {/* <LearnEffect /> */}
       {/* <LearnAPI /> */}
-      <LearnPropDrill name="Praful" />
+      {/* <LearnPropDrill name="Praful" /> */}
+
+      {/* ------------------------------------------------- */}
+      <PasswordCheck />
     </>
   )
 }
